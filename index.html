@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RACESHED FANTASY</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <div class="eyebrow">2026 NASCAR CUP SEASON</div>
+      <h1>RACESHED FANTASY</h1>
+      <p class="sub">Weekly picks, season standings, driver stats, and race-by-race league action.</p>
+    </div>
+    <nav class="hero-links">
+      <a href="#leaderboard">Standings</a>
+      <a href="#weekly-picks">Weekly Picks</a>
+      <a href="#driver-stats">Driver Stats</a>
+      <a href="#schedule">Schedule</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section id="snapshot" class="card">
+      <h2>League Snapshot</h2>
+      <div id="snapshotGrid" class="snapshot-grid"></div>
+    </section>
+
+    <section id="leaderboard" class="card">
+      <h2>Season Leaderboard</h2>
+      <div id="leaderboardTable"></div>
+    </section>
+
+    <section id="latest-race" class="card">
+      <h2>Latest Scored Race</h2>
+      <div id="latestRace"></div>
+    </section>
+
+    <section id="weekly-picks" class="card wide">
+      <div class="section-head">
+        <div>
+          <h2>Weekly Picks</h2>
+          <p class="small">See who took which cars in the latest scored race.</p>
+        </div>
+      </div>
+      <div id="weeklyPicks"></div>
+    </section>
+
+    <section id="driver-stats" class="card wide">
+      <div class="section-head">
+        <div>
+          <h2>Driver Stats</h2>
+          <p class="small">Most picked cars and how they have performed for the league so far.</p>
+        </div>
+      </div>
+      <div id="driverStats"></div>
+    </section>
+
+    <section id="players" class="card">
+      <h2>Player Roster</h2>
+      <div id="playerPills" class="pill-wrap"></div>
+    </section>
+
+    <section id="rules" class="card">
+      <h2>League Rules</h2>
+      <ul class="rules">
+        <li>$5 buy-in per player per official NASCAR Cup race.</li>
+        <li>Each player picks 3 car numbers.</li>
+        <li>Scoring uses official NASCAR points only.</li>
+        <li>Winning car gets 55 points.</li>
+        <li>Highest combined 3-car total wins the week.</li>
+      </ul>
+    </section>
+
+    <section id="schedule" class="card wide">
+      <h2>2026 Schedule</h2>
+      <div id="scheduleTable"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>RACESHED FANTASY • Built for the shed crew</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
